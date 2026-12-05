@@ -1,0 +1,8 @@
+{
+  "usernameValid": "Admin",
+  "passwordValid": "admin123",
+  "usernameSalah": "UserTidakTerdaftar",
+  "passwordSalah": "SalahPass123",
+  "pesanInvalid": "Invalid credentials",
+  "pesanRequired": "Required"
+}

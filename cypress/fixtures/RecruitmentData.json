@@ -1,0 +1,14 @@
+{
+  "firstName": "Daniel",
+  "lastName": "Timothy",
+  "emailValid": "danieltimothy1907@gmail.com",
+  "emailSalah": "danieltimothy1907gmail.com",
+  "tanggalDari": "2026-20-11",
+  "tanggalSampai": "2026-01-11",
+  "statusKandidat": "Application Initiated",
+  "statusVacancy": "Active",
+  "pesanEmailSalah": "Expected format: admin@example.com",
+  "pesanTanggalSalah": "To date should be after from date",
+  "pesanSimpan": "Successfully Saved",
+  "pesanHapus": "Successfully Deleted"
+}
